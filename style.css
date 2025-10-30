@@ -1,0 +1,126 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #333333; /* Default dark background */
+    color: #f4f4f4;
+    transition: background-color 0.5s;
+    margin: 0;
+    padding: 20px;
+}
+
+#app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    color: #4CAF50;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+#video-upload, #add-to-playlist-btn {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#add-to-playlist-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#add-to-playlist-btn:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+}
+
+#bg-color-picker {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 3px solid #4CAF50;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#main-content {
+    display: flex;
+    gap: 20px;
+}
+
+#video-player-area {
+    flex: 3;
+    position: relative;
+}
+
+#video-player {
+    width: 100%;
+    max-height: 60vh;
+    background: black;
+    border-radius: 8px;
+}
+
+#delete-video-btn {
+    background: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#side-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.panel {
+    background: #333;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.panel h2 {
+    color: #4CAF50;
+    border-bottom: 1px solid #4CAF50;
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    max-height: 30vh;
+    overflow-y: auto;
+}
+
+ul li {
+    padding: 8px;
+    margin-bottom: 5px;
+    background: #444;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+ul li:hover {
+    background: #555;
+}

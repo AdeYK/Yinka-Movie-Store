@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Video Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <h1>Cool Video Player</h1>
+
+        <div id="controls">
+            <input type="file" id="video-upload" accept="video/*" multiple>
+            <button id="add-to-playlist-btn" disabled>Add to Playlist</button>
+            <input type="color" id="bg-color-picker" value="#333333" title="Change Background">
+        </div>
+
+        <div id="main-content">
+            <div id="video-player-area">
+                <video id="video-player" controls autoplay></video>
+                <button id="delete-video-btn" disabled>Delete from List</button>
+            </div>
+
+            <div id="side-panel">
+                <div class="panel">
+                    <h2>Playlist</h2>
+                    <ul id="playlist">
+                        </ul>
+                </div>
+
+                <div class="panel">
+                    <h2>Watch History</h2>
+                    <ul id="history">
+                        </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
